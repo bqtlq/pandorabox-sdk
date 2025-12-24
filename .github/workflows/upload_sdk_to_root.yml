@@ -1,0 +1,54 @@
+name: 上传SDK到pandorabox-sdk仓库根目录（含所有隐藏文件）
+on: workflow_dispatch
+
+jobs:
+  upload_to_root:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30  # 适配海量文件的上传超时
+    steps:
+      - name: 检出新项目代码
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          clean: false  # 保留仓库原有文件（避免误删）
+
+      - name: 下载并解压SDK到根目录（无额外层级）
+        run: |
+          set -e
+          # SDK下载地址（和之前一致）
+          SDK_URL="http://downloads.pangubox.com:6380/pandorabox/19.01/targets/ralink/mt7620/PandoraBox-SDK-ralink-mt7620_gcc-5.5.0_uClibc-1.0.x.Linux-x86_64-2018-12-31-git-4b6a3d5ca.tar.xz"
+          
+          # 1. 静默下载压缩包
+          wget -q --timeout=60 --tries=5 "$SDK_URL" -O sdk.tar.xz && echo "✅ 压缩包下载完成"
+          
+          # 2. 直接解压到仓库根目录（核心修改：无-C参数，去掉--strip-components=1也可，看压缩包结构）
+          # --strip-components=1 ：如果压缩包内有顶层文件夹，就去掉；没有则可省略
+          tar -xf sdk.tar.xz --strip-components=1 --preserve-permissions > /dev/null 2>&1 && echo "✅ 解压完成（直接到根目录，含所有隐藏文件）"
+          
+          # 3. 验证根目录下的隐藏文件（确认解压到根目录）
+          echo "🔍 验证根目录下的隐藏文件（示例）："
+          find ./ -maxdepth 2 -type f -name ".*" | head -10  # 列出根目录/一级子目录的前10个隐藏文件
+          
+          # 4. 清理压缩包
+          rm -f sdk.tar.xz && echo "🗑️ 压缩包清理完成"
+
+      - name: 提交并推送所有文件到根目录
+        run: |
+          set -e
+          # 配置Git身份
+          git config --global user.name "GitHub Actions"
+          git config --global user.email "actions@github.com"
+          git config --global core.excludesfile /dev/null
+          git config --global http.postBuffer 524288000
+          
+          # 添加根目录下所有文件（含隐藏文件，无过滤）
+          git add . --force > /dev/null 2>&1
+          
+          # 提交并推送
+          if git diff --staged --quiet; then
+            echo "ℹ️ 无文件变更，无需提交"
+          else
+            git commit -m "feat: 上传PandoraBox SDK到仓库根目录（含所有隐藏文件）" --quiet && echo "✅ 提交所有文件完成"
+            git push --quiet || (echo "🔄 首次推送失败，重试..." && git push --quiet)
+            echo "🚀 所有文件已直接上传到pandorabox-sdk仓库根目录！"
+          fi
