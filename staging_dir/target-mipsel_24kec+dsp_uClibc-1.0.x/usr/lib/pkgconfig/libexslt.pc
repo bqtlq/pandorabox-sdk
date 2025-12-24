@@ -1,0 +1,12 @@
+prefix=/usr
+exec_prefix=/usr
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+
+Name: libexslt
+Version: 0.8.17
+Description: EXSLT Extension library
+Requires: libxml-2.0
+Libs: -L${libdir} -lexslt -lxslt  -L/var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/usr/lib -lxml2 -L/var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/host/lib -lz -lm -ldl  
+Cflags: -I${includedir}

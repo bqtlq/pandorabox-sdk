@@ -1,0 +1,11 @@
+prefix=/usr
+exec_prefix=/usr
+includedir=${prefix}/include
+libdir=${exec_prefix}/lib
+
+Name: libidn2
+Description: Library implementing IDNA2008 and TR46
+Version: 2.0.4
+Cflags: -I${includedir}
+Libs: -L${libdir} -lidn2
+Libs.private: -L/var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/usr/lib/libiconv-stub/lib -liconv -L/var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/usr/lib -lunistring

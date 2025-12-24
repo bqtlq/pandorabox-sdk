@@ -1,0 +1,9 @@
+./
+./usr
+./usr/bin
+./usr/bin/meshd-nl80211
+./usr/bin/meshd
+./usr/bin/mon
+./host
+./etc
+./etc/authsae.cfg

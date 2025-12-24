@@ -1,0 +1,9 @@
+./
+./usr
+./usr/lib
+./usr/lib/libpri.so
+./usr/lib/libpri.so.1.4
+./usr/lib/libpri.a
+./usr/include
+./usr/include/libpri.h
+./host

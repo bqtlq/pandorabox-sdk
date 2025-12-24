@@ -1,0 +1,11 @@
+prefix=/var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/host
+exec_prefix=/var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/host
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: GThread
+Description: Thread support for GLib
+Requires: glib-2.0
+Version: 2.49.7
+Libs: -L${libdir} -lgthread-2.0 -pthread
+Cflags: -pthread

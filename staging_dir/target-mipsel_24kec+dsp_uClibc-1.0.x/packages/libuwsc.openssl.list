@@ -1,0 +1,11 @@
+./
+./usr
+./usr/lib
+./usr/lib/libuwsc.so
+./usr/lib/libuwsc.so.2.0.4
+./usr/include
+./usr/include/uwsc
+./usr/include/uwsc/log.h
+./usr/include/uwsc/uwsc.h
+./usr/include/uwsc/config.h
+./host

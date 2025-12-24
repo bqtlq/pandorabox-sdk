@@ -1,0 +1,176 @@
+=head2 Tue Jan  1 06:31:25 2019: C<Module> L<File::ShareDir::Install|File::ShareDir::Install>
+
+=over 4
+
+=item *
+
+C<installed into: /var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/host/usr/lib/perl5/site_perl/5.22.1>
+
+=item *
+
+C<LINKTYPE: static>
+
+=item *
+
+C<VERSION: 0.10>
+
+=item *
+
+C<EXE_FILES: >
+
+=back
+
+=head2 Tue Jan  1 06:31:25 2019: C<Module> L<File::ShareDir::Install|File::ShareDir::Install>
+
+=over 4
+
+=item *
+
+C<installed into: /var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/host/usr/lib/perl5/site_perl/5.22.1>
+
+=item *
+
+C<LINKTYPE: static>
+
+=item *
+
+C<VERSION: 0.10>
+
+=item *
+
+C<EXE_FILES: >
+
+=back
+
+=head2 Tue Jan  1 06:31:28 2019: C<Module> L<Inline|Inline>
+
+=over 4
+
+=item *
+
+C<installed into: /var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/host/usr/lib/perl5/site_perl/5.22.1>
+
+=item *
+
+C<LINKTYPE: static>
+
+=item *
+
+C<VERSION: 0.80>
+
+=item *
+
+C<EXE_FILES: >
+
+=back
+
+=head2 Tue Jan  1 06:31:28 2019: C<Module> L<Inline|Inline>
+
+=over 4
+
+=item *
+
+C<installed into: /var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/host/usr/lib/perl5/site_perl/5.22.1>
+
+=item *
+
+C<LINKTYPE: static>
+
+=item *
+
+C<VERSION: 0.80>
+
+=item *
+
+C<EXE_FILES: >
+
+=back
+
+=head2 Tue Jan  1 06:31:31 2019: C<Module> L<Parse::RecDescent|Parse::RecDescent>
+
+=over 4
+
+=item *
+
+C<installed into: /var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/host/usr/lib/perl5/site_perl/5.22.1>
+
+=item *
+
+C<LINKTYPE: static>
+
+=item *
+
+C<VERSION: 1.967013>
+
+=item *
+
+C<EXE_FILES: >
+
+=back
+
+=head2 Tue Jan  1 06:31:31 2019: C<Module> L<Parse::RecDescent|Parse::RecDescent>
+
+=over 4
+
+=item *
+
+C<installed into: /var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/host/usr/lib/perl5/site_perl/5.22.1>
+
+=item *
+
+C<LINKTYPE: static>
+
+=item *
+
+C<VERSION: 1.967013>
+
+=item *
+
+C<EXE_FILES: >
+
+=back
+
+=head2 Tue Jan  1 06:31:34 2019: C<Module> L<Inline::C|Inline::C>
+
+=over 4
+
+=item *
+
+C<installed into: /var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/host/usr/lib/perl5/site_perl/5.22.1>
+
+=item *
+
+C<LINKTYPE: static>
+
+=item *
+
+C<VERSION: 0.76>
+
+=item *
+
+C<EXE_FILES: >
+
+=back
+
+=head2 Tue Jan  1 06:31:34 2019: C<Module> L<Inline::C|Inline::C>
+
+=over 4
+
+=item *
+
+C<installed into: /var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/host/usr/lib/perl5/site_perl/5.22.1>
+
+=item *
+
+C<LINKTYPE: static>
+
+=item *
+
+C<VERSION: 0.76>
+
+=item *
+
+C<EXE_FILES: >
+
+=back
+

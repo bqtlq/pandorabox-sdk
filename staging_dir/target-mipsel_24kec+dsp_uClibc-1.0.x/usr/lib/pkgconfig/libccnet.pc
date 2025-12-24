@@ -1,0 +1,11 @@
+prefix=/var/lib/jenkins/workspace/PandoraBox-MT7620/build_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/seafile-ccnet-6.2.2/ipkg-install/usr
+exec_prefix=/usr
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: libccnet
+Description: Client library for accessing ccnet service.
+Version: 6.0.1
+Libs: -L${libdir} -lccnet -L/var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/usr/lib -lsearpc -lgio-2.0 -lgobject-2.0 -lglib-2.0 -ljansson -L/var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/usr/lib -levent -luuid
+Cflags: -I${includedir} -pthread -I/var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/usr/include -I/var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/usr/include/searpc -I/var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/usr/include/glib-2.0 -I/var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/usr/lib/glib-2.0/include -I/var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/usr/include -I/var/lib/jenkins/workspace/PandoraBox-MT7620/staging_dir/target-mipsel_24kec+dsp_uClibc-1.0.x/usr/include
+Requires: gobject-2.0 glib-2.0
